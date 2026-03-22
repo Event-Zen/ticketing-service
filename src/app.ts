@@ -16,7 +16,7 @@ export function createApp() {
   app.use(pinoHttp());
 
   app.use("/health", healthRouter);
-app.use("/api/events", ticketsRouter);
+  app.use("/api/tickets", ticketsRouter);
 
   app.use(errorHandler);
 
