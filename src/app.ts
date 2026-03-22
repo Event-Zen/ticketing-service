@@ -7,7 +7,11 @@ import { healthRouter } from "./api/routes/health.routes";
 import { errorHandler } from "./api/middlewares/errorHandler";
 import { ticketsRouter } from "./api/routes/tickets.routes";
 
-/**`n * Initializes and configures the Express application instances`n * @returns {express.Application}`n */`nexport function createApp() {
+/**
+ * Initializes and configures the Express application instances
+ * @returns {express.Application}
+ */
+export function createApp() {
   const app = express();
 
   app.use(helmet());
